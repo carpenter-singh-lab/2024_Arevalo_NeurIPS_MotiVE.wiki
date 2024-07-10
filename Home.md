@@ -38,6 +38,45 @@ The [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg003
     | DB11609    | DB12554    | INTERACTS_CiC           | drugbank    | pharmebinet | WCJFBSYALHQBSK-UHFFFAOYSA-N | VYVKHNNGDFVQGA-UHFFFAOYSA-N |
     | DB00532    | DB11609    | synergistic interaction | drugbank    | primekg     | GMHKMTDVRCWUDX-UHFFFAOYSA-N | WCJFBSYALHQBSK-UHFFFAOYSA-N |
 
+
+### Files origin
+
+The `inputs` folder structure is as follows:
+
+```
+inputs
+├── annotations
+│   ├── compound_compound.parquet
+│   ├── compound_gene.parquet
+│   └── gene_gene.parquet
+├── compound
+│   ├── features.parquet
+│   ├── image_locs.parquet
+│   └── meta.csv.gz
+├── crispr
+│   ├── features.parquet
+│   ├── image_locs.parquet
+│   └── meta.csv.gz
+└── orf
+    ├── features.parquet
+    ├── image_locs.parquet
+    └── meta.csv.gz
+```
+
+
+Where `features` and `meta` files were obtained from the following urls:
+ 
+| File                        | Origin                |
+|-----------------------------|-----------------------|
+| `compound/features.parquet` | [Cell painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/COMPOUND/profiles_var_mad_int_featselect_harmony/profiles_var_mad_int_featselect_harmony.parquet) |
+| `compound/meta.csv.gz`      | [GitHub](https://github.com/jump-cellpainting/datasets/raw/70c3e3554d6982480606c8cdd55cb808c1a796c1/metadata/compound.csv.gz)                |
+| `crispr/features.parquet`   | [Cell painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/CRISPR/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony_PCA_corrected/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony_PCA_corrected.parquet) |
+| `crispr/meta.csv.gz`        | [GitHub](https://github.com/jump-cellpainting/datasets/raw/70c3e3554d6982480606c8cdd55cb808c1a796c1/metadata/crispr.csv.gz)                |
+| `orf/features.parquet`      | [Cell painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/ORF/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony.parquet) |
+| `orf/meta.csv.gz`           | [GitHub](https://github.com/jump-cellpainting/datasets/raw/70c3e3554d6982480606c8cdd55cb808c1a796c1/metadata/orf.csv.gz)                |
+
+`*/image_locs.parquet` and `annotations/*` files are originally produced with this project.
+
 ## Processed data
 
 The [processed data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/data) includes:
