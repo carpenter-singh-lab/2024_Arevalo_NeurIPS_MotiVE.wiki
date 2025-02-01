@@ -11,7 +11,7 @@ Both the [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#c
 ## Input data
 
 The [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/inputs) includes:
- - Cell profiler features (Well level)
+ - CellProfiler features (Well level)
  - ~800K compound-gene annotations of the form:
     | source       | target   | rel_type             | source_id   | database    | inchikey                    |
     |:-------------|:---------|:---------------------|:------------|:------------|:----------------------------|
@@ -68,11 +68,11 @@ Where `features` and `meta` files were obtained from the following urls:
  
 | File                        | Origin                |
 |-----------------------------|-----------------------|
-| `compound/features.parquet` | [Cell painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/COMPOUND/profiles_var_mad_int_featselect_harmony/profiles_var_mad_int_featselect_harmony.parquet) |
+| `compound/features.parquet` | [Cell Painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/COMPOUND/profiles_var_mad_int_featselect_harmony/profiles_var_mad_int_featselect_harmony.parquet) |
 | `compound/meta.csv.gz`      | [GitHub](https://github.com/jump-cellpainting/datasets/raw/70c3e3554d6982480606c8cdd55cb808c1a796c1/metadata/compound.csv.gz)                |
-| `crispr/features.parquet`   | [Cell painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/CRISPR/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony_PCA_corrected/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony_PCA_corrected.parquet) |
+| `crispr/features.parquet`   | [Cell Painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/CRISPR/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony_PCA_corrected/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony_PCA_corrected.parquet) |
 | `crispr/meta.csv.gz`        | [GitHub](https://github.com/jump-cellpainting/datasets/raw/70c3e3554d6982480606c8cdd55cb808c1a796c1/metadata/crispr.csv.gz)                |
-| `orf/features.parquet`      | [Cell painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/ORF/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony.parquet) |
+| `orf/features.parquet`      | [Cell Painting gallery](https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump-assembled/source_all/workspace/profiles/jump-profiling-recipe_2024_a917fa7/ORF/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony/profiles_wellpos_cc_var_mad_outlier_featselect_sphering_harmony.parquet) |
 | `orf/meta.csv.gz`           | [GitHub](https://github.com/jump-cellpainting/datasets/raw/70c3e3554d6982480606c8cdd55cb808c1a796c1/metadata/orf.csv.gz)                |
 
 `*/image_locs.parquet` and `annotations/*` files are originally produced with this project.
@@ -80,11 +80,11 @@ Where `features` and `meta` files were obtained from the following urls:
 ## Processed data
 
 The [processed data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/data) includes:
- - Cell painting feature vectors representing genes and compounds.
+ - Cell Painting feature vectors representing genes and compounds.
  - gene-gene, compound-compound, and compound-gene annotations collected from
    seven databases.
  - random, cold-source and cold-target data splits.
- - Cell painting images catalog(i.e. list of images used to compute features).
+ - Cell Painting images catalog(i.e. list of images used to compute features).
 
 The file structure in the processed data folder matches the output of the snakemake pipeline, which downloads, preprocesses, and merges the collected annotations and Cell Painting profiles into 4 graph datasets with the following organization.
 
