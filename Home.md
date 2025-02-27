@@ -12,7 +12,7 @@ Both the [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#c
 
 The [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/inputs) includes:
  - CellProfiler features (Well level)
- - ~800K compound-gene annotations of the form:
+ - ~800K [compound_gene.parquet](https://cellpainting-gallery.s3.amazonaws.com/cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/inputs/annotations/compound_gene.parquet) annotations of the form:
     | source       | target   | rel_type             | source_id   | database    | inchikey                    |
     |:-------------|:---------|:---------------------|:------------|:------------|:----------------------------|
     | DB12026      | SLCO1B3  | DRUG_TRANSPORTER     | drugbank    | biokg       | MZBLZLWXUBZHSL-FZNJKFJKSA-N |
@@ -22,7 +22,7 @@ The [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg003
     | 10251        | CCND1    | DRUG_INHIBITION_GENE | pubchem     | openbiolink | ZONYXWQDUYMKFB-UHFFFAOYSA-N |
     | DB00643      | STK25    | UPREGULATES_CHuG     | drugbank    | pharmebinet | OPXLLQIJSORQAM-UHFFFAOYSA-N |
     | DB11796      | ABCG2    | transporter          | drugbank    | primekg     | SWMDAPWAQQTBOG-UHFFFAOYSA-N |
- - ~3M gene-gene annotations of the form:
+ - ~3M [gene_gene.parquet](https://cellpainting-gallery.s3.amazonaws.com/cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/inputs/annotations/gene_gene.parquet) annotations of the form:
     | target_a   | target_b   | rel_type            | database    |
     |:-----------|:-----------|:--------------------|:------------|
     | LHX8       | ABI2       | PPI                 | biokg       |
@@ -30,7 +30,7 @@ The [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg003
     | IFNA10     | IFNA21     | GENE_CATALYSIS_GENE | openbiolink |
     | CSNK2A1    | CDC37      | INTERACTS_GiG       | pharmebinet |
     | SAR1A      | STX8       | ppi                 | primekg     |
- - ~10M compound-compound annotations of the form:
+ - ~10M [compound_compound.parquet](https://cellpainting-gallery.s3.amazonaws.com/cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/inputs/annotations/compound_compound.parquet) annotations of the form:
     | source_a   | source_b   | rel_type                | source_id   | database    | inchikey_a                  | inchikey_b                  |
     |:-----------|:-----------|:------------------------|:------------|:------------|:----------------------------|:----------------------------|
     | DB01531    | DB01587    | DDI                     | drugbank    | biokg       | LNNWVNGFPYWNQE-GMIGKAJZSA-N | PWAJCNITSBZRBL-UHFFFAOYSA-N |
