@@ -4,6 +4,8 @@ MOTI$`\mathcal{VE}`$ is a Drug Target Interaction graph dataset of compounds and
 
 All of the input and processed data files can found in the [Cell Painting Gallery](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE).
 
+The raw annotation pipeline outputs that were used to create the dataset, including the ID mapping infrastructure and the original database downloads are available on Zenodo https://zenodo.org/records/18197517.
+
 ## Data
 
 Both the [input data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/inputs) and [processed data](https://cellpainting-gallery.s3.amazonaws.com/index.html#cpg0034-arevalo-su-motive/broad/workspace/publication_data/2024_MOTIVE/data) files are provided. The _inputs_ folder contains all the annotations collected with their original identifiers, along with features at a more granular level (well-based). The _data_ folder contains the processed features, the standardized annotations, and the data splits ready to be used in the DTI prediction task.
